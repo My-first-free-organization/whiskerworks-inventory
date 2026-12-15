@@ -1,4 +1,4 @@
 # Changelog
 
-## Sprint 183
-- inventory: maintenance and dependency updates (2026-12-14 13:16)
+## Sprint 184
+- inventory: maintenance and dependency updates (2026-12-15 07:21)
